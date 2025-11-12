@@ -20,7 +20,14 @@ main {
     box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.24);
     z-index: 1000;
     background-color: white;
+    transition: all 0.3s ease;
 }
+
+.navbar:hover {
+    background-color: #abc6ff;
+    transition: all 0.3s ease;
+}
+
 
 .enlaces {
     display: flex;
@@ -43,7 +50,7 @@ main {
 
 
 .enlaces ul li a:hover {
-    color: #abc6ff;
+    color: #567fd6;
 }
 
 .main-card {
@@ -85,6 +92,14 @@ main {
     transition: all 0.3s ease;
 }
 
+#plane-icon {
+    position: absolute;
+    top: 3%;
+    left: 5%;
+    transform: translate(-50%, -50%);
+    z-index: 999;
+}
+
 #img-historia:hover {
     transform: translate(-50%, -50%) rotateZ(-7deg);
     transition: all 0.3s ease;
@@ -97,7 +112,52 @@ main {
     transition: all 0.3s ease;
 }
 
+.site-footer {
+    margin-top: 50px;
+}
 
+.footer-bottom {
+    text-align: center;
+    background-color: #cacaca;
+    color: #ffffff;
+    padding: 20px 0;
+    font-size: 0.8em;
+}
+
+@media (max-width: 800px) {
+    body {
+        font-size: 14px;
+        background: lightgray;
+    }
+
+    .container {
+        display: block;
+    }
+
+    .main-card {
+        margin: 20px auto;
+        padding: 30px;
+        width: 70%;
+        background-color: #abc6ff61;
+        border-radius: 10px;
+        transition: all 0.3s ease;
+    }
+
+    #img-historia {
+        position: absolute;
+        top: -1%;
+        left: 95%;
+        width: 200px;
+        /* mueve el punto de referencia al centro */
+        transform: translate(-50%, -50%);
+        /* corrige el desplazamiento horizontal */
+        border-radius: 20px;
+        border: #333 2px solid;
+        transition: all 0.3s ease;
+    }
+
+
+}
 
 
 
